@@ -1,0 +1,10 @@
+HTTrack3.49-2 launched on Sun, 07 Sep 2025 15:26:51 at http://www.takeheart.co.uk/
+(httrack http://www.takeheart.co.uk/ -O ./takeheart_site )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:27:43	Error: 	"Not Found" (404) at link www.takeheart.co.uk/aboutth.htm (from www.takeheart.co.uk/)
+15:29:47	Error: 	"Not Found" (404) at link www.takeheart.co.uk/htt<BThe bank charges £5 to cash a non-sterling cheque, so a bank note would be more acceptable than a cheque in these circumstances!<p><center>Our Paypal account is th@ta</BIG>k>B<><b><BIG><BIG><BIG>W</BIG></BIG>hat do I do now?<UL><li>You%20<a%20href= (from www.takeheart.co.uk/the_form.htm)

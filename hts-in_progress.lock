@@ -1,0 +1,7 @@
+Mirror in progress since Sun, 07 Sep 2025 15:26:51 .. please wait!
+httrack http://www.takeheart.co.uk/ -O ./takeheart_site 
+To pause the engine: create an empty file named 'hts-stop.lock'
+PID=91234
+UID=501
+GID=501
+START=1757255211
